@@ -7,15 +7,15 @@ const geist = Geist({ subsets: ["latin"], variable: "--font-geist" })
 const geistMono = Geist_Mono({ subsets: ["latin"], variable: "--font-geist-mono" })
 
 export const metadata: Metadata = {
-  title: "Private AI — Dilnura Qobiljanova",
+  title: "Private AI — Dilnura Qobiljonova",
   description: "Shaxsiy sun'iy intellekt yordamchisi. Llama 3.3 70B modeli asosida ishlaydi.",
-  authors: [{ name: "Dilnura Qobiljanova" }],
-  creator: "Dilnura Qobiljanova",
+  authors: [{ name: "Dilnura Qobiljonova" }],
+  creator: "Dilnura Qobiljonova",
   metadataBase: new URL("https://private-ai-kappa.vercel.app"),
   openGraph: {
     title: "Private AI",
     description: "Shaxsiy sun'iy intellekt yordamchisi",
-    authors: ["Dilnura Qobiljanova"],
+    authors: ["Dilnura Qobiljonova"],
   },
 }
 

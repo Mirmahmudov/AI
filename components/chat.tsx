@@ -115,7 +115,7 @@ export function Chat() {
             </div>
           </div>
         </div>
-        <span className="text-[11px] text-muted-foreground/50">by Dilnura Qobiljanova</span>
+        <span className="text-[11px] text-muted-foreground/50">by Dilnura Qobiljonova</span>
       </header>
 
       {/* Messages area */}
